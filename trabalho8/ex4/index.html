@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 4 - Cadastro de Usuário</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <main>
+    <h1>Cadastro de Usuário</h1>
+    <section>
+      <div class="campo">
+        <label for="usuario">Usuário:</label>
+        <input type="text" id="usuario" name="usuario">
+        <p id="erroUsuario" class="erro"></p>
+      </div>
+      <div class="campo">
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" name="senha">
+        <p id="erroSenha" class="erro"></p>
+      </div>
+      <div class="campo">
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email">
+        <p id="erroEmail" class="erro"></p>
+      </div>
+      <div class="campo">
+        <button id="btnCadastrar" onclick="validarFormulario()">Cadastrar</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

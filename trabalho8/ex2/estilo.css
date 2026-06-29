@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+main {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  padding: 20px 24px;
+  width: 300px;
+  margin: 40px auto;
+}
+
+h1 {
+  font-size: 1.4em;
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+label {
+  font-size: 0.85em;
+}
+
+select {
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+
+p {
+  font-size: 0.85em;
+  margin-top: 10px;
+  margin-bottom: 0;
+}
